@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of an E-commerce Virtual Assistant, Executive Assistant, and Customer Support Specialist.">
+  <title>Chriszel Anne | E-commerce VA & Business Support</title>
+  <style>
+    :root {
+      --navy: #14263d;
+      --blue: #315b80;
+      --teal: #5b9b98;
+      --cream: #f6f4ef;
+      --white: #fff;
+      --ink: #263445;
+      --muted: #667487;
+      --line: #e2e7eb;
+      --shadow: 0 16px 45px rgba(20,38,61,.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, 92%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(246,244,239,.94); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(226,231,235,.8); }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; letter-spacing: .04em; color: var(--navy); font-size: 1rem; }
+    .navlinks { display: flex; gap: 24px; align-items: center; font-size: .9rem; color: #526174; }
+    .navlinks a:hover { color: var(--teal); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border-radius: 999px; background: var(--teal); color: white; font-weight: 700; font-size: .92rem; border: 0; transition: transform .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); background: #477f7c; }
+    .btn.outline { background: transparent; color: var(--navy); border: 1px solid #c7d1da; }
+    .hero { padding: 86px 0 78px; background: radial-gradient(circle at 80% 20%, #dce9e6 0, transparent 35%), linear-gradient(135deg, #f6f4ef, #edf1f2); }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 60px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .16em; color: var(--teal); font-size: .78rem; font-weight: 800; }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); line-height: 1.07; letter-spacing: -.045em; color: var(--navy); margin: 16px 0 22px; }
+    h1 span { color: var(--teal); }
+    .hero p { max-width: 650px; font-size: 1.12rem; color: #536275; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .hero-card { background: var(--navy); color: white; padding: 34px; border-radius: 28px; box-shadow: var(--shadow); position: relative; overflow: hidden; }
+    .hero-card:after { content: ""; position: absolute; width: 190px; height: 190px; border: 35px solid rgba(91,155,152,.22); border-radius: 50%; right: -65px; top: -65px; }
+    .hero-card .big { font-size: 2.8rem; line-height: 1; font-weight: 800; color: #9ed0c8; }
+    .hero-card h3 { margin: 16px 0 8px; font-size: 1.25rem; }
+    .hero-card p { color: #d1dbe5; font-size: .95rem; }
+    .pill-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .pill { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15); padding: 7px 11px; border-radius: 99px; font-size: .78rem; color: #e5edf2; }
+    section { padding: 82px 0; }
+    section.white { background: white; }
+    .section-head { max-width: 700px; margin-bottom: 38px; }
+    h2 { color: var(--navy); font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; letter-spacing: -.035em; margin: 10px 0 16px; }
+    .section-head p { color: var(--muted); font-size: 1.04rem; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 20px; padding: 26px; box-shadow: 0 8px 28px rgba(20,38,61,.035); }
+    .white .card { background: #fbfcfc; }
+    .icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: #e5f0ed; color: var(--teal); font-size: 1.3rem; margin-bottom: 18px; }
+    h3 { color: var(--navy); margin: 0 0 10px; font-size: 1.12rem; }
+    .card p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { border: 1px solid #d9e2e5; background: #fff; color: #41556b; padding: 10px 15px; border-radius: 999px; font-size: .9rem; }
+    .experience { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .role { border-left: 3px solid var(--teal); padding: 4px 0 4px 22px; }
+    .role .date { font-size: .8rem; font-weight: 800; color: var(--teal); text-transform: uppercase; letter-spacing: .08em; }
+    .role h3 { margin: 8px 0 4px; }
+    .role .company { color: var(--muted); font-size: .9rem; margin-bottom: 10px; }
+    .role p { margin: 0; color: #5e6b7b; font-size: .93rem; }
+    .samples { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .sample { border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: white; }
+    .sample-top { background: linear-gradient(135deg, var(--navy), #315b80); color: white; padding: 24px; min-height: 130px; display: flex; flex-direction: column; justify-content: end; }
+    .sample-top small { color: #a8d4cd; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+    .sample-body { padding: 24px; }
+    .sample-body p { color: var(--muted); font-size: .94rem; }
+    .sample-body ul { color: #536275; padding-left: 20px; font-size: .9rem; }
+    .note { background: #fff8e9; border: 1px solid #f0dfb7; padding: 14px 17px; border-radius: 12px; color: #765c2d; font-size: .85rem; margin-top: 24px; }
+    .contact { background: var(--navy); color: white; border-radius: 28px; padding: 50px; display: grid; grid-template-columns: 1fr auto; gap: 35px; align-items: center; }
+    .contact h2 { color: white; }
+    .contact p { color: #d3dde7; max-width: 620px; }
+    footer { padding: 28px 0; color: #7a8795; font-size: .82rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .hero-grid, .experience { grid-template-columns: 1fr; gap: 30px; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .hero { padding: 60px 0; }
+      section { padding: 60px 0; }
+      .contact { grid-template-columns: 1fr; padding: 34px; }
+    }
+    @media (max-width: 560px) {
+      .navlinks { display: none; }
+      .cards, .samples { grid-template-columns: 1fr; }
+      .hero-card { padding: 26px; }
+      h1 { font-size: 2.8rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">CHRISZEL ANNE · BUSINESS SUPPORT</a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#work">Work Samples</a><a href="#contact">Contact</a>
+      </div>
+      <a class="btn" href="#contact">Let's Connect</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Virtual Assistant · E-commerce · Executive Support</div>
+        <h1>Reliable support.<br><span>Smarter operations.</span></h1>
+        <p>I help e-commerce businesses and busy executives keep customer experience, store operations, and day-to-day workflows running smoothly—with organized, thoughtful, and dependable support.</p>
+        <div class="actions">
+          <a class="btn" href="#work">Explore My Work</a>
+          <a class="btn outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="big">5+ yrs</div>
+        <h3>Customer service & business operations experience</h3>
+        <p>Combining hands-on e-commerce support, customer care, technical support, executive assistance, and lead generation.</p>
+        <div class="pill-list"><span class="pill">Shopify</span><span class="pill">Dropshipping</span><span class="pill">Customer Support</span><span class="pill">Executive Assistance</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="white" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">A little about me</div>
+        <h2>Your organized, proactive partner behind the scenes.</h2>
+        <p>I’m an experienced customer support and business operations professional with a background spanning e-commerce, dropshipping, technical support, executive assistance, and lead generation. I focus on clear communication, careful follow-through, and helping teams work more efficiently.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">◎</div><h3>Customer-first mindset</h3><p>Professional communication, thoughtful complaint handling, and a consistent focus on customer experience.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Operations focused</h3><p>Order workflows, fulfillment follow-ups, store processes, and keeping business tasks organized.</p></article>
+        <article class="card"><div class="icon">✓</div><h3>Reliable execution</h3><p>Detail-oriented support, documentation, task coordination, and dependable follow-through.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What I can help with</div>
+        <h2>Services built around your business needs.</h2>
+        <p>Flexible support across customer experience, e-commerce operations, and executive workflows.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">🛍</div><h3>Shopify & Dropshipping</h3><p>Store support, order management, fulfillment monitoring, product/order coordination, and customer updates.</p></article>
+        <article class="card"><div class="icon">✉</div><h3>Customer Support</h3><p>Email and ticket handling, delivery inquiries, refund-related communication, complaint resolution, and escalation support.</p></article>
+        <article class="card"><div class="icon">⌁</div><h3>Funnel & Post-Purchase Flows</h3><p>Customer journey planning, funnel coordination, order confirmation touchpoints, and post-purchase communication workflows.</p></article>
+        <article class="card"><div class="icon">▤</div><h3>Dispute & Chargeback Support</h3><p>Payment dispute coordination, evidence organization, timeline documentation, and response preparation for platforms and payment providers.</p></article>
+        <article class="card"><div class="icon">♙</div><h3>Executive Assistance</h3><p>Administrative support for leadership, document organization, research, coordination, and workflow assistance.</p></article>
+        <article class="card"><div class="icon">⌕</div><h3>Lead Generation & Research</h3><p>Prospect research and list building using tools such as LinkedIn Sales Navigator, Apollo, and RocketReach.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Tools & capabilities</div>
+        <h2>Skills and platforms</h2>
+        <p>A practical mix of customer-facing, operational, and research skills.</p>
+      </div>
+      <div class="skills">
+        <span class="skill">Shopify</span><span class="skill">Dropshipping Operations</span><span class="skill">Order Management</span><span class="skill">Customer Service</span><span class="skill">Email Support</span><span class="skill">Complaint Resolution</span><span class="skill">Funnel Building</span><span class="skill">Post-Purchase Flows</span><span class="skill">Chargeback Support</span><span class="skill">PayPal</span><span class="skill">Klarna</span><span class="skill">Stripe</span><span class="skill">Chargeflow</span><span class="skill">Chargeback.io</span><span class="skill">LinkedIn Sales Navigator</span><span class="skill">Apollo</span><span class="skill">RocketReach</span><span class="skill">Technical Support</span><span class="skill">Workflow Documentation</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Professional background</div>
+        <h2>Experience that supports the bigger picture.</h2>
+      </div>
+      <div class="experience">
+        <div class="role">
+          <div class="date">August 2025 – December 2026</div>
+          <h3>Customer Service Manager</h3>
+          <div class="company">E-commerce / Dropshipping Operations</div>
+          <p>Manage customer support and storefront operations, coordinate Shopify order management, handle customer concerns, support payment disputes, and contribute to funnel and post-purchase workflows.</p>
+        </div>
+        <div class="role">
+          <div class="date">September 2019 – May 2020</div>
+          <h3>Subject Matter Expert</h3>
+          <div class="company">24/7 AI</div>
+          <p>Supported and coached representatives, strengthened product knowledge, addressed product concerns, and assisted with customer relationship management and support processes.</p>
+        </div>
+        <div class="role">
+          <div class="date">June 2018 – June 2019</div>
+          <h3>Technical Support Representative</h3>
+          <div class="company">SITEL</div>
+          <p>Provided customer-facing technical support, troubleshooting assistance, issue documentation, and clear guidance to customers.</p>
+        </div>
+        <div class="role">
+          <div class="date">November 2022 – Present</div>
+          <h3>Executive Assistant to the CEO</h3>
+          <div class="company">Executive and business support</div>
+          <p>Supported a CEO, founder, and co-founder; transformed clinical pathways, workflows, and organizational documents into clinical effectiveness content; and conducted lead research using professional prospecting tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Selected portfolio samples</div>
+        <h2>A glimpse of how I work.</h2>
+        <p>These sample project outlines demonstrate my approach. They can be replaced or expanded with sanitized screenshots and real work examples.</p>
+      </div>
+      <div class="samples">
+        <article class="sample">
+          <div class="sample-top"><small>Sample 01 · Customer experience</small><h3 style="color:white;margin:8px 0 0">Customer Support Response System</h3></div>
+          <div class="sample-body"><p>A consistent, empathetic support workflow for common e-commerce inquiries.</p><ul><li>Delivery and tracking updates</li><li>Product concerns and troubleshooting</li><li>Refund and escalation communication</li><li>Clear documentation and follow-up</li></ul></div>
+        </article>
+        <article class="sample">
+          <div class="sample-top"><small>Sample 02 · Store operations</small><h3 style="color:white;margin:8px 0 0">Order Management Workflow</h3></div>
+          <div class="sample-body"><p>A structured process to monitor orders from purchase through delivery.</p><ul><li>Order status and fulfillment checks</li><li>Exception and delay tracking</li><li>Customer notification checkpoints</li><li>Follow-up and resolution log</li></ul></div>
+        </article>
+        <article class="sample">
+          <div class="sample-top"><small>Sample 03 · Marketing operations</small><h3 style="color:white;margin:8px 0 0">Funnel & Post-Purchase Journey</h3></div>
+          <div class="sample-body"><p>A customer journey map connecting acquisition, checkout, and after-sale communication.</p><ul><li>Landing page and product journey</li><li>Checkout and order confirmation</li><li>Post-purchase messaging sequence</li><li>Customer care touchpoints</li></ul></div>
+        </article>
+        <article class="sample">
+          <div class="sample-top"><small>Sample 04 · Executive support</small><h3 style="color:white;margin:8px 0 0">Research & Lead Generation</h3></div>
+          <div class="sample-body"><p>A repeatable prospect research and documentation process for business development.</p><ul><li>Prospect sourcing and qualification</li><li>Contact and company research</li><li>Organized lead list and notes</li><li>Follow-up tracking</li></ul></div>
+        </article>
+      </div>
+      <div class="note"><strong>Portfolio privacy:</strong> Use fictional sample data or redact customer names, emails, order numbers, payment details, and employer-confidential information before publishing work samples.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <div class="eyebrow">Have a project in mind?</div>
+          <h2>Let’s make your day-to-day easier.</h2>
+          <p>If you’re looking for dependable support with e-commerce operations, customer experience, or executive workflows, I’d be happy to discuss how I can help.</p>
+          <p><strong>Email:</strong> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=besanazel@gmail.com" target="_blank" rel="noopener noreferrer">besanazel@gmail.com</a></p>
+        </div>
+        <a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=besanazel@gmail.com&su=Virtual%20Assistant%20Opportunity" target="_blank" rel="noopener noreferrer">Email Me</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="year"></span> Chriszel Anne · Professional Portfolio</span><span>Virtual Assistant | E-commerce | Business Support</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
